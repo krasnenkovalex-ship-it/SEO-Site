@@ -30,3 +30,25 @@ h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}h1,h2{fon
 
 /* Desktop navigation must not display the mobile toggle. */
 @media(min-width:761px){.menu{display:none!important}}
+
+/* Stage 3 — commercial copy layout, accessible headings and pricing hierarchy. */
+.hero-side{align-self:center;justify-content:flex-start;padding:30px}
+.hero-side .side-head{border-bottom:1px solid #51504a;padding-bottom:17px}
+.hero-side .side-label{margin:25px 0 5px}
+.hero-side .side-price strong{color:var(--orange);font-size:clamp(27px,3vw,38px)}
+.hero-side .side-price strong small{font-size:11px;color:#c6c2ba;font-weight:600}
+.hero-side .micro{margin-top:15px}
+.hero h1{max-width:13.5ch}
+.scope{max-width:100ch}
+.scope-link{display:inline-block;color:#963a13;font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-top:5px}
+.service-list summary{display:block;padding:0}
+.service-heading{display:grid;grid-template-columns:42px minmax(0,1fr) 28px;align-items:center;gap:18px;padding:21px 2px;font-size:clamp(18px,2vw,24px);letter-spacing:-.035em;line-height:1.2}
+.service-heading .service-no{letter-spacing:0}
+.service-title{display:block;min-width:0}
+.service-list summary:hover .service-title{color:#963a13}
+.service-list summary small{letter-spacing:0;line-height:1.45}
+.service-list details[open] summary .plus{background:#efe9df}
+.approach-note{margin-top:27px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;max-width:90ch}
+@media(max-width:1000px){.hero-side{padding:22px}.nav{gap:18px}.navlinks{gap:15px}}
+@media(max-width:760px){.hero-side{padding:18px;align-self:stretch}.hero-side .side-head{padding-bottom:11px}.hero-side .side-label{margin:12px 0 3px}.hero-side .side-price strong{font-size:28px}.hero-side .micro{margin-top:8px}.hero h1{max-width:15ch}.service-list summary{padding:0}.service-heading{grid-template-columns:24px minmax(0,1fr) 26px;gap:9px;padding:18px 0}.approach-note{margin-top:20px}}
+@media(max-width:370px){.hero-side .side-price strong{font-size:23px}.service-heading{font-size:17px}}
