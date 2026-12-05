@@ -13,6 +13,7 @@
     "build:cloudflare": "node scripts/build.mjs --cloudflare",
     "test:release": "node --test scripts/check-release.test.mjs",
     "test:content": "node scripts/check-content.mjs",
-    "test:live": "node scripts/check-live.mjs"
+    "test:live": "node scripts/check-live.mjs",
+    "test:quality": "npm run test:content && npm run test:release && npm run build:preview"
   }
 }

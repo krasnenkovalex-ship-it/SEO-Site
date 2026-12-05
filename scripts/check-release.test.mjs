@@ -51,3 +51,31 @@ test('analytics classifies internal example and tariff links on production origi
   const n=hits.length;fire('https://other.example/examples/');assert.equal(hits.length,n);
   window.seoAnalytics.disable();fire(fixture+'/#prices');assert.equal(hits.length,n);
 });
+
+test('origin validation rejects silent normalization and malformed DNS labels',()=>{
+  for(const bad of [' https://brand.by','https://brand.by ','https://brand.by:443','https://brand.by/./','https://brand.by/foo/..','https://brand.by//','https://brand.by\\','https://%62rand.by','https://foo..by','https://-foo.by','https://foo-.by','https://foo_bar.by','https://foo.by.','https://0x7f000001'])assert.throws(()=>validateOrigin(bad),bad);
+  assert.equal(validateOrigin('https://Brand.by/'),'https://brand.by');
+  assert.equal(validateOrigin('https://пример.бел'),'https://xn--e1afmkfd.xn--90ais');
+});
+
+// All public documents, their href/src and fragment targets are checked as a
+// small static-site graph. External contacts are syntax-checked, not fetched.
+test('preview and production have a complete local link and asset graph',()=>{
+  for(const f of [preview(),live()]){
+    const pages=[['index.html','/'],['examples/index.html','/examples/'],['404.html','/missing/nested/']];
+    for(const [path,requestPath] of pages){
+      const h=f[path];assert.match(h,/<html lang="ru">/);assert.equal((h.match(/<h1\b/g)||[]).length,1,path);
+      const ids=[...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,path+' duplicate IDs');
+      assert.ok(ids.includes('main'),path+' missing main landmark');
+      for(const m of h.matchAll(/\b(href|src)="([^"]+)"/g)){
+        const [,kind,raw]=m;const u=new URL(raw,fixture+requestPath);
+        assert.equal(u.protocol,'https:',`${path}: invalid scheme ${raw}`);
+        if(u.origin!==fixture){assert.equal(kind,'href',`${path}: external script/resource`);continue;}
+        const requested=u.pathname;let file=requested===requestPath?path:requested==='/'?'index.html':requested.endsWith('/')?requested.slice(1)+'index.html':requested.slice(1);
+        assert.ok(Object.hasOwn(f,file),`${path}: missing local target ${raw} -> ${file}`);
+        if(u.hash){assert.equal(typeof f[file],'string',raw);const target=decodeURIComponent(u.hash.slice(1));assert.ok([...f[file].matchAll(/\bid="([^"]+)"/g)].some(m=>m[1]===target),`${path}: missing fragment ${raw}`);}
+      }
+    }
+    assert.ok(f['assets/social-card.png'].length>1000);
+  }
+});

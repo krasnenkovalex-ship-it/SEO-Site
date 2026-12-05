@@ -10,10 +10,13 @@ export function loadInputs(root=ROOT) {
 }
 export function validateOrigin(raw,{allowFixture=false}={}) {
   if (!raw || typeof raw!=='string') throw new Error('SITE_ORIGIN is required for production; use the approved HTTPS origin.');
+  // Reject syntax that URL parsing would silently normalize (paths, explicit :443,
+  // credentials, escaped hostnames, whitespace, backslashes). IDN labels are checked after URL punycode conversion.
+  if (!/^https:\/\/[^\s\/:@?#%\\]+\/?$/iu.test(raw)) throw new Error('SITE_ORIGIN must be an HTTPS DNS origin, with no path, port or credentials.');
   let u; try { u=new URL(raw); } catch { throw new Error('SITE_ORIGIN must be an HTTPS origin.'); }
   if (u.protocol!=='https:' || u.username || u.password || u.port || u.pathname!=='/' || u.search || u.hash || /[?#]/.test(raw)) throw new Error('SITE_ORIGIN must have HTTPS, no path, port, credentials, query or fragment.');
   const host=u.hostname;
-  if (!host.includes('.') || host.endsWith('.') || /^\d+(\.\d+){3}$/.test(host) || /[:\[\]]/.test(host)) throw new Error('SITE_ORIGIN requires a public DNS hostname.');
+  if (host.length>253 || !host.includes('.') || /^\d+(\.\d+){3}$/.test(host) || !host.split('.').every(label=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label))) throw new Error('SITE_ORIGIN requires a public DNS hostname.');
   if (!allowFixture && (/(^|\.)(localhost|local|test|invalid|example)$/.test(host) || /(^|\.)example\.(com|org|net)$/.test(host))) throw new Error('Reserved or test domain is not a production origin.');
   return u.origin;
 }
