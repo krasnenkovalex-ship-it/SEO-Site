@@ -10,7 +10,7 @@ A service landing needs clear ownership, real expertise and verifiable deliverab
 Expanded editorial word budget from 850–1050 to 850–1200 specifically to accommodate C10; the density goal and all existing keyword/term quotas remain unchanged. No change in the original semantic IDs or numerical package commitments. The prior Stage 3 report is historical, tied to its old blob; this report is current.
 - index.html blob: 0dd127292146bb9277590f79819b152b30ba3e50
 - assets/styles.css blob: 461ec5c232a96b54db1fa65e140730cbd417dac4
-- examples/index.html blob: c2d8c1250912c8e4b0ed64c0d14597fa2996d66a
+- examples/index.html blob: c5a367c354742e7d882c7c760cb9a1a0a943e2d0
 - Main tokens: 1124; selected site lemma 44 / 1124 = 3.91% (PASS_APPROX_ONLY).
 - Keywords 8/8; MUST 43/43; SHOULD 9/9; excluded 5/5.
 - H1/H2/H3: 1/9/16. 10 chunks. Missing internal fragment targets 0; duplicate IDs 0. Example page 4 documents.
@@ -32,6 +32,6 @@ Expanded editorial word budget from 850–1050 to 850–1200 specifically to acc
 | оптимизация | 7 | 0.62% |
 | geo | 6 | 0.53% |
 ## UI QA
-Chromium/Playwright page.set_content on exact local file copies, CSS and JS inlined for the test. Main landing: 320,390,768,900,1024,1440 widths: original menu, service/FAQ disclosures, keyboard and Telegram draft checks pass, zero horizontal overflow and page errors. No-JS main: 320,390,768,1440 pass. New trust section anchor and example page layout/4 document anchors verified on all six widths; sample page tested without JavaScript. Relative link targets checked in source; actual navigation between pages using page.goto was blocked by the managed browser (ERR_BLOCKED_BY_ADMINISTRATOR), so deployment round-trip has not been tested. New trust desktop and mobile screenshots inspected. 
+Chromium/Playwright page.set_content on exact local file copies, CSS and JS inlined for the test. Main landing: 320,390,768,900,1024,1440 widths: original menu, service/FAQ disclosures, keyboard and Telegram draft checks pass, zero horizontal overflow and page errors. No-JS main: 320,390,768,1440 pass. New trust section anchor and example page layout/4 document anchors verified on all six widths; sample page tested without JavaScript. Relative link targets checked in source; actual navigation between pages using page.goto was blocked by the managed browser (ERR_BLOCKED_BY_ADMINISTRATOR), so deployment round-trip has not been tested. New trust desktop and mobile screenshots inspected. The mobile sample-table cell grouping issue discovered visually was fixed by wrapping each value in a single span; six-width sample tests repeated successfully. 
 ## Remaining production gates
 Public host not assigned. No live network/CWV/Lighthouse, real Safari/iOS or external contact verification. No external Advego/BAR or regional SERP/frequency validation. Final approval of case evidence and optional genuine headshot needed. Do not add analytics or legal identifiers without owner-supplied settings. No deployment yet.
