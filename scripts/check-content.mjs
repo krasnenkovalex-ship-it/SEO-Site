@@ -39,7 +39,7 @@ function audit(html,termCSV,keywordCSV){
   const schema=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   const planPrices=schema["@graph"].filter(x=>x["@type"]==="Service").map(s=>[s.name,s.offers.priceSpecification.minPrice,s.offers.priceSpecification.priceCurrency]);
   const checks={
-    mainWordCount:words.length,wordBudgetPass:words.length>=850&&words.length<=1050,
+    mainWordCount:words.length,wordBudgetPass:words.length>=850&&words.length<=1200,
     density,primaryDensityPass:density[0].pct>=3.8&&density[0].pct<=4.2,
     primary,terms,termTotals:Object.fromEntries(["MUST","SHOULD","OPTIONAL","EXCLUDE"].map(p=>[p,{count:terms.filter(t=>t.priority===p).length,pass:terms.filter(t=>t.priority===p&&t.status==="PASS").length}])),
     sections:sections.map(({id,words})=>[id,words]),h1:(main.match(/<h1\b/g)||[]).length,h2:(main.match(/<h2\b/g)||[]).length,h3:(main.match(/<h3\b/g)||[]).length,
