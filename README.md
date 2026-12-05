@@ -50,4 +50,12 @@ SEO-частотности и KD по BY/RU не подтверждены. Сб�
 - `examples/index.html`: технический аудит, СЯ, контент-стратегия и отчёт в иллюстративном формате. noindex, follow; не включать в sitemap.
 - `scripts/check-trust.py`: локальная браузерная проверка главной и примеров на шести ширинах (Chromium / Playwright; при необходимости CHROMIUM_PATH). Межстраничный сетевой тест выполнить на опубликованной версии.
 - [trust-qa.md](docs/trust-qa.md): текущий отчёт: 1124 токена main, 44 словоформы леммы «сайт» (3,91% APPROX_ONLY), 8/8 планов exact/near, 43/43 MUST и 9/9 SHOULD. Бюджет расширен до 1200 токенов из-за новой секции. Предыдущие QA-файлы исторические.
-- Для статического хостинга публиковать только index.html, assets/, examples/ и robots.txt; docs/, scripts/ и qa/ — материалы разработки. Публичный домен и production QA пока не выполнены.
+- Для статического хостинга использовать сборочный каталог `dist/` (см. следующий этап); исходники, docs/, scripts/ и qa/ не публиковать. Публичный домен и production QA пока не выполнены.
+
+## PRODUCTION & TECHNICAL SEO (05.12.2026)
+- [production-guide.md](docs/production-guide.md) — настройки Cloudflare Pages, запуск preview, переход на утверждённый HTTPS-домен, GSC/Вебмастер и аналитика.
+- `npm run build:preview` — локальная сборка в `dist/` с noindex, без canonical и sitemap. `npm run build:production` требует `SITE_ORIGIN`; для Git-сборки Cloudflare — `npm run build:cloudflare`.
+- `npm run test:release` — 10 проверок генератора, метаданных, схем, безопасности и событий. `npm run test:content` — прежний SEO-аудит, `npm run test:live` — проверка фактического опубликованного домена, когда он будет назначен.
+- `assets/analytics.js` — адаптер GA4/Метрики, по умолчанию полностью выключен; реальные SDK/ID и согласие пользователей не настроены. Переход в мессенджер не считается полученной заявкой.
+- [production-qa.md](docs/production-qa.md) — 10/10 Node-тестов и 6/6 локальных Chromium viewport, ограничения сетевых проверок. Контент главной сохранён; новый исходник noindex до сборки. Публиковать только `dist/`.
+- Статус: готово безопасное preview и production-сборщик. Публичный домен не назначен, живой сайт и сбор аналитики не запускались.

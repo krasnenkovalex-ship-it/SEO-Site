@@ -1,0 +1,9 @@
+/dist/
+/.dist-tmp-*/
+/node_modules/
+/qa/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
