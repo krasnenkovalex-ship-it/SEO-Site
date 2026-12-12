@@ -1,0 +1,40 @@
+{
+  "width": 1920,
+  "pages": [
+    {
+      "page": "home",
+      "width": 1920,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "services",
+      "width": 1920,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "geo",
+      "width": 1920,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "cases",
+      "width": 1920,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    }
+  ],
+  "downloads": [],
+  "deep_links": [],
+  "errors": []
+}

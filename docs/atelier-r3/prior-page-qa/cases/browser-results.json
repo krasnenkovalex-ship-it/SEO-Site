@@ -1,0 +1,81 @@
+[
+  {
+    "width": 320,
+    "height": 740,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "NOT_TESTED",
+    "menu": "PASS",
+    "page_errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "PASS_BYTES_MATCH",
+    "menu": "PASS",
+    "page_errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "NOT_TESTED",
+    "menu": "PASS",
+    "page_errors": []
+  },
+  {
+    "width": 1024,
+    "height": 900,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "NOT_TESTED",
+    "menu": "desktop",
+    "page_errors": []
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "PASS_BYTES_MATCH",
+    "menu": "desktop",
+    "page_errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "horizontal_overflow": 0,
+    "filters": "PASS",
+    "structure_lab": "PASS",
+    "studio": "PASS",
+    "keyboard_switch": "PASS",
+    "download": "NOT_TESTED",
+    "menu": "desktop",
+    "page_errors": []
+  },
+  {
+    "no_js": 390,
+    "case_count": 3,
+    "tool_count": 4,
+    "architecture_panels": 3,
+    "horizontal_overflow": 0
+  }
+]

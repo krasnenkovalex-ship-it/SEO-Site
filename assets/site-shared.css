@@ -1,0 +1,25 @@
+/* ATELIER R3 / shared site navigation. Preserve page-level compositions. */
+body[data-site-page] .header .nav,body[data-site-page] .footer .shell{width:min(calc(100% - 64px),1360px)}
+body[data-site-page] .header .nav{min-height:64px;gap:18px}
+body[data-site-page] .nav .brand-role{display:none}
+body[data-site-page] .navigation{gap:clamp(10px,1.5vw,24px);font-size:13px}
+body[data-site-page] .navigation a{white-space:nowrap;padding:12px 10px;color:#f2e3ee}
+body[data-site-page] .navigation a[aria-current="page"]{background:linear-gradient(135deg,#f3cce230,#c9a7ea14);color:#ffccba;box-shadow:inset 0 0 0 1px #d8b1d13a}
+body[data-site-page] .navigation a:hover{color:#ffd5c5;background:#ffffff12}
+body[data-site-page] .navigation a:focus-visible,.site-related a:focus-visible,.site-footer-nav a:focus-visible,.site-link:focus-visible{outline:2px solid #ffb69b;outline-offset:3px}
+.site-link{display:inline-flex;gap:7px;align-items:center;font-size:13px;font-weight:700;line-height:1.5;color:inherit;text-decoration:underline;text-underline-offset:4px;margin-top:12px;max-width:100%;overflow-wrap:anywhere}
+.site-link .icon{width:14px;height:14px;flex:none}
+.dark-stage .site-link,.geo-page .site-related a{color:#ffd0bd}
+.site-link:hover{text-decoration-thickness:2px}
+.site-related-wrap{background:#1d1425;color:#fff4ee;padding:22px 0 28px;border-top:1px solid #a77eac38}
+.site-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.site-related a{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0;padding:17px 19px;border:1px solid #e4bce43b;border-radius:16px;background:linear-gradient(135deg,#50334c68,#2f2136);color:#fff0e9;transition:border-color .2s,background .2s}
+.site-related a:hover{border-color:#ffb298;background:#49304b}
+.site-related small{color:#d7b8d1;font-size:11px;letter-spacing:.075em;text-transform:uppercase;font-weight:650}
+.site-related strong{font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+.site-related a span{display:flex;align-items:center;justify-content:space-between;gap:12px}.site-related .icon{width:16px;height:16px;flex:none;color:#ffb69b}
+.site-footer-nav{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;margin:0;padding:18px 0 0;border-top:1px solid #e6c4e12b;color:#f2e2ef;font-size:12px;font-weight:600}
+.site-footer-nav a[aria-current="page"]{color:#ffb69b}
+@media(max-width:900px){body[data-site-page] .header .nav,body[data-site-page] .footer .shell{width:calc(100% - 32px)}body[data-site-page] .navigation a{white-space:normal}.js body[data-site-page] .navigation a{min-height:45px;padding:12px}.site-related{grid-template-columns:1fr}.site-related-wrap{padding:16px 0 20px}}
+@media(max-width:600px){body[data-site-page] .header .nav{min-height:62px;gap:8px}.site-related a{padding:13px 15px}.site-footer-nav{gap:12px 16px}.site-related strong{font-size:15px}}
+@media print{.site-related-wrap,.site-footer-nav,.site-link{display:none!important}}

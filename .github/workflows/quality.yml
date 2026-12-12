@@ -1,8 +1,5 @@
-name: SEO Site Quality Gate
-on:
-  push:
-  pull_request:
-  workflow_dispatch:
+name: ATELIER R3 Quality Gate
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -14,26 +11,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Content, release and safe preview checks
-        run: npm run test:quality
+      - run: npm run test:quality
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install test browser
-        run: |
+      - run: |
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
-      - name: Browser regression
-        run: |
-          python scripts/check-ui.py
-          python scripts/check-trust.py
-          python scripts/check-analytics.py
-          python scripts/check-accessibility.py
-      - name: Preserve QA artifacts
-        if: always()
+          python scripts/check-browser.py
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: seo-site-qa
+          name: atelier-r3-qa
           path: qa/
           if-no-files-found: ignore
-          retention-days: 7

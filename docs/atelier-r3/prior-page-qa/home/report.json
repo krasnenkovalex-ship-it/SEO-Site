@@ -1,0 +1,88 @@
+{
+  "version": "ATELIER Home R3",
+  "source": "ATELIER 5.3 Dark Luxury, ATELIER R2 and user-provided R1 files",
+  "rendered_checks": [
+    {
+      "viewport": "320x740",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": "not run",
+      "JS_errors": []
+    },
+    {
+      "viewport": "390x844",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": 4,
+      "JS_errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": "not run",
+      "JS_errors": []
+    },
+    {
+      "viewport": "1024x768",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": "not run",
+      "JS_errors": []
+    },
+    {
+      "viewport": "1440x1000",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": 4,
+      "JS_errors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "navigation": "set_content",
+      "overflow": 0,
+      "broken_images": [],
+      "AI_tabs": 4,
+      "workbench_tabs": 4,
+      "case_dialogs": 5,
+      "fit_choices": 3,
+      "CSV_downloads": "not run",
+      "JS_errors": []
+    }
+  ],
+  "duplicate_ids": [],
+  "broken_local_links": [],
+  "html_sha256": "df9f263415a5dd887dc40195514881fa2433bc8f0bf462b5fa0057407ede424b",
+  "status": "local design review; NOT_PUBLISHED",
+  "limitations": [
+    "Chromium offline set_content; no live host or Safari checks",
+    "Full SEO audit / BАР and final content TЗ pending",
+    "Cases based on owner-supplied descriptions; no original exports",
+    "GEO Monitor/AI examples illustrate workflows; not live service integration"
+  ]
+}

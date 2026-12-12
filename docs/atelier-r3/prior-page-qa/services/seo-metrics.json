@@ -1,0 +1,40 @@
+[
+  {
+    "revision": "R2",
+    "W": 1060,
+    "anchors": {
+      "SEO": {
+        "F": 17,
+        "density": 1.604
+      },
+      "сайт": {
+        "F": 16,
+        "density": 1.509
+      },
+      "продвижение": {
+        "F": 10,
+        "density": 0.943
+      }
+    },
+    "sha256": "371a2fc2de39870b26657c8ce5d8af9a404cac99a5be7734afbdc713afd1b342"
+  },
+  {
+    "revision": "Services R3",
+    "W": 1447,
+    "anchors": {
+      "SEO": {
+        "F": 24,
+        "density": 1.659
+      },
+      "сайт": {
+        "F": 19,
+        "density": 1.313
+      },
+      "продвижение": {
+        "F": 12,
+        "density": 0.829
+      }
+    },
+    "sha256": "287381d939d94a0d71ab58c9ead20e95839f35abeaefba6ff599a8aceb6f5df3"
+  }
+]

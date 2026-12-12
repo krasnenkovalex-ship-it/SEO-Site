@@ -1,0 +1,78 @@
+{
+  "width": 390,
+  "pages": [
+    {
+      "page": "home",
+      "width": 390,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "services",
+      "width": 390,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "geo",
+      "width": 390,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    },
+    {
+      "page": "cases",
+      "width": 390,
+      "h1": 1,
+      "overflow": 0,
+      "navigation": "PASS",
+      "interactive": "PASS"
+    }
+  ],
+  "downloads": [
+    [
+      "home",
+      "atelier-doc-semantic.csv",
+      651
+    ],
+    [
+      "services",
+      "atelier-doc-semantic.csv",
+      651
+    ],
+    [
+      "geo",
+      "GEO-observations.csv",
+      466
+    ],
+    [
+      "cases",
+      "semantic-registry.csv",
+      7782
+    ]
+  ],
+  "deep_links": [
+    [
+      "services",
+      "catalog"
+    ],
+    [
+      "cases",
+      "architecture"
+    ],
+    [
+      "geo",
+      "monitor"
+    ],
+    [
+      "history",
+      "back-forward"
+    ]
+  ],
+  "errors": []
+}

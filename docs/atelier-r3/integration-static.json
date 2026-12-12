@@ -1,0 +1,52 @@
+{
+  "pages": {
+    "home": {
+      "path": "index.html",
+      "title": "Частный SEO-специалист в Минске и Беларуси — Александр Красненков",
+      "h1": "SEO, которое двигает бизнес вперёд.",
+      "original_body_preserved": true,
+      "new_crosslinks": 6,
+      "robots": "noindex, follow",
+      "source_sha256": "df9f263415a5dd887dc40195514881fa2433bc8f0bf462b5fa0057407ede424b"
+    },
+    "services": {
+      "path": "uslugi/index.html",
+      "title": "SEO-продвижение интернет-магазинов в Минске | Услуги и цены — Александр Красненков",
+      "h1": "SEO-продвижение интернет-магазинов и сайтов услуг.",
+      "original_body_preserved": true,
+      "new_crosslinks": 3,
+      "robots": "noindex, follow",
+      "source_sha256": "9265e89e45df163a07c740f65d2f81e58a11d5d0a2c2455089a1ea19368cf94f"
+    },
+    "geo": {
+      "path": "geo/index.html",
+      "title": "GEO-продвижение в нейросетях и аудит AI-видимости — Александр Красненков",
+      "h1": "GEO-продвижение в нейросетях.",
+      "original_body_preserved": true,
+      "new_crosslinks": 3,
+      "robots": "noindex, follow",
+      "source_sha256": "dab94c35bc07c6fbb7bbe291c07de37e301fcb7f06cf824cfce5bfa5ef26324b"
+    },
+    "cases": {
+      "path": "kejsy/index.html",
+      "title": "SEO-кейсы с цифрами и ИИ-инструменты — Александр Красненков",
+      "h1": "SEO-кейсы. Работа в деталях.",
+      "original_body_preserved": true,
+      "new_crosslinks": 3,
+      "robots": "noindex, follow",
+      "source_sha256": "a17ab827a3ac041d0e67899b4c06f1b7854d1ab59af756bc442d5ae7dfe264b6"
+    }
+  },
+  "static_checks": {
+    "h1": 4,
+    "local_href_src": 369,
+    "aria_refs": 65
+  },
+  "issues": [],
+  "shared_assets": 29,
+  "source_asset_occurrences": 71,
+  "body_preservation": "PASS",
+  "deployment": "NOT_PUBLISHED",
+  "semantic_full_audit": "PENDING_FINAL_TZ",
+  "new_route_links": 15
+}

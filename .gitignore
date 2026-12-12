@@ -1,9 +1,6 @@
-/dist/
-/.dist-tmp-*/
-/node_modules/
-/qa/
+dist/
+qa/
+node_modules/
 __pycache__/
-*.pyc
 .env
 .env.*
-!.env.example

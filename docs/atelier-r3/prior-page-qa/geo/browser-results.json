@@ -1,0 +1,71 @@
+{
+  "tests": [
+    {
+      "width": 320,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "NOT_RUN",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "PASS",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    },
+    {
+      "width": 768,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "NOT_RUN",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "NOT_RUN",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "PASS",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "layout": "PASS",
+      "scenarios": 3,
+      "manual_observation": "PASS",
+      "no_response_denominator": "PASS",
+      "csv_download": "NOT_RUN",
+      "clear": "PASS",
+      "FAQ": "PASS",
+      "errors": []
+    }
+  ],
+  "no_js": true
+}

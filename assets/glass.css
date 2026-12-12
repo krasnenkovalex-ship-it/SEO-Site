@@ -1,0 +1,157 @@
+/* ATELIER 5.2 — Glass study. Additive CSS, original editorial design and content retained. */
+body[data-glass]{--glass-r:22px;--glass-glint:rgba(255,231,242,.24);--glass-x:50%;--glass-y:20%;--glass-line:rgba(235,211,237,.32);--glass-depth:0 14px 38px #21122620;--header-tint:rgba(26,17,33,.88);--glass-blur:18px;--mist:rgba(255,249,246,.78);--smoke:rgba(44,29,51,.70)}
+body[data-glass] .header{position:sticky;top:0;z-index:40;background:var(--header-tint);border-bottom:1px solid var(--glass-line);box-shadow:0 8px 36px #100c191c;-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(135%);backdrop-filter:blur(var(--glass-blur)) saturate(135%)}
+body[data-glass] .nav-contact,body[data-glass] .btn-outline{background:#fff1ff0d;border-color:#e5c9ea73;box-shadow:inset 0 1px 0 #ffffff1a;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+body[data-glass] .btn-outline:hover{background:#e9b9f123;border-color:#f6ccda}
+body[data-glass] .dark-stage{background:radial-gradient(ellipse at 87% 16%,#542c56 0%,#27182f 38%,transparent 71%),linear-gradient(150deg,#18111f,#100d16 84%)}
+body[data-glass] .light-stage{position:relative;background:radial-gradient(ellipse at 91% 12%,#d4bddf 0,transparent 35%),radial-gradient(ellipse at 13% 32%,#fff8ee 0,transparent 43%),radial-gradient(ellipse at 78% 66%,#e8c8d4 0,transparent 44%),#efe7e3}
+body[data-glass] .hero-art{transition:filter .35s var(--ease)}
+body[data-glass] .hero h1{text-shadow:0 3px 28px #0b071d87}
+body[data-glass] .hero-features{gap:8px;align-items:stretch}
+body[data-glass] .hero-features>div{position:relative;isolation:isolate;padding:12px 11px;background:linear-gradient(125deg,#f7d4ff13,#2e1d3c3d);border:1px solid #dec1e63b;border-radius:13px;box-shadow:inset 0 1px 0 #fff1ff19;transition:background .25s,border-color .25s;min-width:0}
+body[data-glass] .hero-features>div+div{border-left:1px solid #dec1e63b;padding-left:11px}
+body[data-glass] .hero-features>div:hover{background:#e0b0ec20;border-color:#edbbd86e}
+body[data-glass] .hero-features .icon{width:25px;height:25px;flex:none}
+body[data-glass] .quick-price{padding:9px 14px;min-height:43px;border:1px solid #d5afce53;border-radius:99px;background:#3b264c78;box-shadow:inset 0 1px 0 #fff2ff23,0 5px 20px #110a191e;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background .22s,border-color .22s}
+body[data-glass] .quick-price:hover{background:#74517891;border-color:#e9b3da}
+body[data-glass] .cases-panel{border-color:#c9a8d23a;background:linear-gradient(135deg,#fff1ff10,#946ba61b);box-shadow:inset 0 1px 0 #fff1ff1c,0 18px 55px #09050e45}
+body[data-glass] .case-card{border:1px solid #d5b9db61;box-shadow:inset 0 1px 0 #f7d8fe2c;transition:border-color .25s,box-shadow .25s}
+body[data-glass] .case-card:hover{border-color:#f2bfd1ad;box-shadow:inset 0 1px 0 #fff8fa5e,0 10px 20px #12091d35}
+body[data-glass] .case-link{background:#33233ec9;border-color:#f8deef36;box-shadow:inset 0 1px 0 #fff7ff13;-webkit-backdrop-filter:blur(18px) saturate(125%);backdrop-filter:blur(18px) saturate(125%);min-height:44px}
+body[data-glass] .case-link:hover{background:#654166e6}
+body[data-glass] .case-proof-metrics>div{padding:7px 10px;background:#dab9eb10;border:1px solid #d5b9dc33;border-radius:10px;flex:1}
+body[data-glass] .material-card{position:relative;isolation:isolate;border:1px solid #fff8f1;background:var(--mist);box-shadow:var(--glass-depth),inset 0 1px 0 #ffffffc9;-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(120%);backdrop-filter:blur(var(--glass-blur)) saturate(120%)}
+body[data-glass] .material-card::after,body[data-glass] .price-card::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit;background:radial-gradient(ellipse at var(--glass-x) var(--glass-y),var(--glass-glint),transparent 46%);opacity:0;transition:opacity .35s}
+body[data-glass] .material-image{margin:6px 6px 0;border-radius:12px 12px 8px 8px;box-shadow:0 6px 18px #492d501e}
+body[data-glass] .media-tag{background:#281b39c7;border:1px solid #e2c3ed53;color:#fff;padding:5px 8px}
+body[data-glass] .material-bottom{border-top:1px solid #8f729833;margin-top:auto;padding-top:10px}
+body[data-glass] .arrow-dot{border:1px solid #fff7ef9c;background:#f7e4e8a8;box-shadow:inset 0 1px 0 #fff5fa;transition:transform .25s,background .25s}
+body[data-glass] .material-card:hover .arrow-dot{transform:translateX(2px);background:#ffe5d9}
+body[data-glass] .bento{border-color:#fff5f0c9;box-shadow:var(--glass-depth),inset 0 1px 0 #fff7f599}
+body[data-glass] .dark-card{border-color:#c8a2d357;box-shadow:0 14px 36px #42274a30,inset 0 1px 0 #f2d6ff2b}
+body[data-glass] .method{background:radial-gradient(ellipse at 85% 3%,#673467,#281a35 63%,#1c1425 100%)}
+body[data-glass] .step-detail{background:rgba(242,216,255,.095);border-color:#d5a9dd55;box-shadow:inset 0 1px 0 #f9ddfa19;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body[data-glass] .step-tabs button span{box-shadow:inset 0 1px 0 #e1b9f33d}
+body[data-glass] .step-tabs button[aria-selected=true] span{box-shadow:0 5px 18px #ff946d3b,inset 0 1px 0 #ffe4d878}
+body[data-glass] .geo{background:radial-gradient(ellipse at 94% 75%,#d0b2d9,#f4e5e4 48%,#fff7f0 91%)}
+body[data-glass] .geo-caption{padding:7px 10px;border:1px solid #fffbf7;background:#fff6f0c9;box-shadow:0 5px 15px #65526921;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+body[data-glass] .price-card{border-radius:var(--glass-r);box-shadow:var(--glass-depth),inset 0 1px 0 #ffffff4d;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+body[data-glass] .price-dark{background:radial-gradient(ellipse at 102% 2%,#754c7a,#3a2547 44%,#24182f 91%);border-color:#a785b87d}
+body[data-glass] .price-light{background:radial-gradient(ellipse at 100% 98%,#ecc4c3a8,#fff8f0b5 64%,#ffffffd9);border-color:#fff;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+body[data-glass] .price-dark .price-art{opacity:.72}
+body[data-glass] .price-light .price-art{opacity:.5}
+body[data-glass] .price-actions{border-top:1px solid #b08fae40;padding-top:12px}
+body[data-glass] .price-dark .price-actions{border-top-color:#f7cde53b}
+body[data-glass] .price-scope{display:inline-flex;max-width:100%;width:fit-content;padding:5px 9px;border-radius:8px;border:1px solid #d9bbc257;background:#fff9f259;color:#472c47}
+body[data-glass] .price-dark .price-scope{background:#e5bbf215;border-color:#e7b5e650;color:#fff0f6}
+body[data-glass] .start-plan{background:linear-gradient(124deg,#fff9f2c4,#e9d8ebae);border:1px solid #fff8f3;box-shadow:var(--glass-depth),inset 0 1px 0 #ffffffb8;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body[data-glass] .faq{background:linear-gradient(140deg,#fffaf4b8,#eee0e5b5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body[data-glass] .faq details{border:1px solid #fffaf7;background:#fffbf7b5;box-shadow:0 3px 10px #654b6010,inset 0 1px 0 #fff}
+body[data-glass] .faq details[open]{background:#fffaf6e6;border-color:#d6b5ce}
+body[data-glass] .contact{background:radial-gradient(ellipse at 95% 10%,#7b416f,#36223c 57%,#1f1328)}
+body[data-glass] .contact-buttons .round-btn{background:#ffffff12;border-color:#f6cce962;backdrop-filter:blur(10px)}
+body[data-glass] .detail-dialog{background:#f9f1eced;border:1px solid #fff8f4;box-shadow:0 35px 120px #14071b8f,inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(24px) saturate(115%);backdrop-filter:blur(24px) saturate(115%)}
+body[data-glass] .detail-dialog::backdrop{background:#1a0f249e;-webkit-backdrop-filter:blur(7px) saturate(90%);backdrop-filter:blur(7px) saturate(90%)}
+body[data-glass] .dialog-header{background:#faf2edf7;border-bottom:1px solid #d2bfcc77;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+body[data-glass] .dialog-table{background:#fffbf9d9;box-shadow:inset 0 1px 0 #fff,0 5px 16px #4b2d5211}
+body[data-glass] .dialog-table th{background:#e9dceb; color:#442c4a}
+body[data-glass] .dialog-close{background:#e5d4e0c9;color:#3d2944}
+body[data-glass] .mobile-cta{background:#23172ce8;border-color:#f0c8ef66;box-shadow:0 12px 40px #160a2391,inset 0 1px 0 #ffffff24;-webkit-backdrop-filter:blur(20px) saturate(130%);backdrop-filter:blur(20px) saturate(130%)}
+@media(hover:hover) and (pointer:fine){body[data-glass] .material-card:hover::after,body[data-glass] .price-card:hover::after{opacity:1}body[data-glass] .material-card:hover{box-shadow:0 20px 38px #532c5530,inset 0 1px 0 #fff;transform:translateY(-4px)}body[data-glass] .price-card:hover{transform:translateY(-3px);box-shadow:0 20px 45px #3c23453e,inset 0 1px 0 #fff8}}
+/* 01 — SOFT FROST: translucent pearl surfaces, warm frosted acrylic and refined edges. */
+body[data-glass="soft"]{--glass-blur:18px;--mist:rgba(255,252,249,.76);--header-tint:rgba(37,26,45,.89);--glass-depth:0 12px 32px #6045601a;--glass-glint:#fffdf6ad;--glass-r:22px}
+body[data-glass="soft"] .light-stage{background:radial-gradient(ellipse at 13% 3%,#fffaf4 0,transparent 44%),radial-gradient(ellipse at 90% 13%,#d4b9df 0,transparent 43%),radial-gradient(ellipse at 65% 76%,#eac2bf 0,transparent 46%),linear-gradient(135deg,#f3ede7,#e7dae8)}
+body[data-glass="soft"] .material-card{border-radius:20px}
+body[data-glass="soft"] .material-image{margin:7px 7px 0;border-radius:14px 14px 10px 10px}
+body[data-glass="soft"] .material-body{padding-bottom:17px}
+body[data-glass="soft"] .price-light{background:radial-gradient(ellipse at 95% 94%,#eab8c0b3,transparent 60%),linear-gradient(140deg,#ffffffd9,#ffefead1);box-shadow:0 14px 36px #5a345a24,inset 0 1px 0 white}
+body[data-glass="soft"] .geo-text .btn,body[data-glass="soft"] .btn-light{background:#ffffff70;box-shadow:inset 0 1px 0 white;border-color:#bc9eb679}
+body[data-glass="soft"] .hero-features>div{background:linear-gradient(140deg,#bd9cc527,#ae8fba0e);border-color:#d9bbdd54}
+/* 02 — DARK LUXURY: suspended smoked-glass chrome, deep violet light, satin dark control surfaces. */
+body[data-glass="luxury"]{--glass-blur:24px;--mist:rgba(46,30,53,.85);--header-tint:rgba(17,12,24,.73);--glass-line:#d9acd348;--glass-depth:0 17px 42px #1f0b2d29;--glass-glint:#efbaff35;--glass-r:24px}
+body[data-glass="luxury"] .header{padding:8px 0;border-bottom:0;box-shadow:none;background:#17101dba}
+body[data-glass="luxury"] .nav{min-height:64px;border:1px solid #e6c4e146;border-radius:999px;padding:8px 16px;background:linear-gradient(135deg,#3f2e49b9,#241b30ad);box-shadow:0 9px 30px #0c061e4d,inset 0 1px 0 #f5e4ff20}
+body[data-glass="luxury"] .dark-stage{background:radial-gradient(ellipse at 88% 23%,#683365 0,#392142 32%,transparent 65%),linear-gradient(140deg,#100e18,#161020 85%)}
+body[data-glass="luxury"] .hero-features>div{background:linear-gradient(140deg,#b489d026,#251431bc);border-color:#dcafe35b;box-shadow:inset 0 1px 0 #e5c8fa2b,0 5px 24px #130a2326}
+body[data-glass="luxury"] .quick-price{border-color:#f0b9d076;background:linear-gradient(120deg,#6a365b9e,#241b39ba)}
+body[data-glass="luxury"] .cases-panel{background:linear-gradient(120deg,#ad7bc718,#25192ee8);border-color:#d6b2e34d;border-radius:26px}
+body[data-glass="luxury"] .case-link{background:#2c1e37dc}
+body[data-glass="luxury"] .light-stage{background:radial-gradient(ellipse at 91% 12%,#cdb7d7 0,transparent 39%),radial-gradient(ellipse at 10% 58%,#fff7ef 0,transparent 46%),#eee4e3}
+body[data-glass="luxury"] .material-card{border-color:#72597c97;color:#fff3f7;background:linear-gradient(145deg,#684665e8,#33233fe8 57%,#261b35f0);box-shadow:0 16px 37px #4d28542d,inset 0 1px 0 #f5d9ff45;border-radius:21px}
+body[data-glass="luxury"] .material-body p{color:#ead8ee}
+body[data-glass="luxury"] .material-body h3 .icon{color:#ffae92}
+body[data-glass="luxury"] .material-bottom{border-color:#f1c1e53c}
+body[data-glass="luxury"] .material-bottom>span:first-child{color:#f1d4e9}
+body[data-glass="luxury"] .arrow-dot{background:#f0d9f01a;color:#fff0f4;border-color:#ecc8ec68;box-shadow:inset 0 1px 0 #fff1ff28}
+body[data-glass="luxury"] .material-card:hover .arrow-dot{background:#945e89}
+body[data-glass="luxury"] .price-dark{background:radial-gradient(ellipse at 105% 0,#83507d,#42263f 40%,#24192e 88%)}
+body[data-glass="luxury"] .price-light{background:radial-gradient(ellipse at 95% 99%,#efd2c0,transparent 65%),linear-gradient(135deg,#fffaf7d9,#edd8f2bf)}
+body[data-glass="luxury"] .start-plan{background:linear-gradient(130deg,#ffffffc9,#e0cbe6c9)}
+body[data-glass="luxury"] .contact{background:radial-gradient(ellipse at 100% 14%,#8c426d,#4a254a 37%,#23162f 72%);border-color:#c3a2cd70}
+/* 03 — EDITORIAL GLASS: asymmetric document rail, offset modules and cut-glass details. */
+body[data-glass="editorial"]{--glass-blur:16px;--header-tint:rgba(27,18,34,.88);--mist:rgba(255,250,246,.82);--glass-depth:0 12px 30px #5632531d;--glass-glint:#f8d6ef75;--glass-r:18px}
+body[data-glass="editorial"] .header{border-bottom-color:#eac3e065}
+body[data-glass="editorial"] .hero-features>div{border-radius:5px 14px 14px 5px;border-left:2px solid #f6a98e80;background:linear-gradient(110deg,#f0c8f226,#4d2f6512)}
+body[data-glass="editorial"] .hero-features>div+div{border-left:2px solid #f6a98e80}
+body[data-glass="editorial"] .quick-price{border-radius:12px;background:linear-gradient(120deg,#a5688c45,#50335a82)}
+body[data-glass="editorial"] .cases-panel{border-radius:18px;background:linear-gradient(140deg,#a586c018,#20142866)}
+body[data-glass="editorial"] .case-card{border-radius:15px}
+body[data-glass="editorial"] .light-stage{background:radial-gradient(ellipse at 95% 10%,#cdb6dc 0,transparent 34%),radial-gradient(ellipse at 5% 44%,#fbf0e2 0,transparent 44%),linear-gradient(145deg,#f5ede6,#e7dce8)}
+body[data-glass="editorial"] .material-card{border-radius:16px;background:linear-gradient(150deg,#fffdfbe0,#eedbe4bd)}
+body[data-glass="editorial"] .material-image{border-radius:10px 10px 8px 8px}
+body[data-glass="editorial"] .materials-grid .material-card:first-child{background:linear-gradient(145deg,#503653e8,#251a32f0);border-color:#94759f;color:#fff6f5}
+body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body p{color:#e9daec}
+body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body h3 .icon{color:#ffac92}
+body[data-glass="editorial"] .materials-grid .material-card:first-child .material-bottom>span:first-child{color:#eed3e6}
+body[data-glass="editorial"] .materials-grid .material-card:first-child .arrow-dot{background:#ffffff18;color:white;border-color:#d5b4db91;box-shadow:inset 0 1px 0 #fff3}
+body[data-glass="editorial"] .materials-grid .material-card:first-child .material-bottom{border-color:#d8abd34f}
+body[data-glass="editorial"] .geo{border-radius:26px 8px 26px 8px}
+body[data-glass="editorial"] .method{border-radius:8px 26px 8px 26px}
+body[data-glass="editorial"] .start-plan{border-radius:6px 20px 20px 6px;border-left:3px solid #a45276;background:linear-gradient(120deg,#fff9f4d9,#e9d7edb5)}
+body[data-glass="editorial"] .price-light{background:radial-gradient(ellipse at 104% 95%,#eeb7b6ad,transparent 57%),linear-gradient(135deg,#fff9f5dd,#e6d7ecb3)}
+body[data-glass="editorial"] .price-card{border-radius:18px 8px 18px 8px}
+@media(min-width:1181px){
+ body[data-glass="editorial"] .materials{grid-template-columns:240px minmax(0,1fr);gap:24px}
+ body[data-glass="editorial"] .materials-grid{grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);grid-template-rows:repeat(3,minmax(115px,auto));gap:12px}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child{grid-row:1 / 4;grid-column:1;display:flex;flex-direction:column}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child .material-image{aspect-ratio:1.55;min-height:205px;flex:1}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body{flex:0 0 auto;padding:20px 19px 18px;gap:10px}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body h3{font-size:24px;line-height:1.14}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body p{font-size:14px}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child){flex-direction:row;align-items:stretch;min-height:0;gap:0}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child) .material-image{width:42%;flex:0 0 42%;aspect-ratio:unset;margin:6px;min-height:96px}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child) .material-body{min-width:0;padding:12px 12px 11px 5px;gap:3px}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child) .material-body h3{font-size:15px;min-height:auto}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child) .material-body p{font-size:12px}
+ body[data-glass="editorial"] .materials-grid .material-card:not(:first-child) .material-bottom{padding-top:6px}
+}
+@media(min-width:901px) and (max-width:1180px){body[data-glass="editorial"] .materials-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}body[data-glass="editorial"] .material-image{aspect-ratio:2.25}}
+/* Mobile uses static depth. Blur is restricted to the small, floating controls, avoiding excessive paint costs. */
+@media(max-width:900px){
+ body[data-glass="luxury"] .nav{border-radius:22px;min-height:64px;padding:8px 12px}
+ body[data-glass="luxury"] .header{padding:6px 0}
+ body[data-glass="luxury"] .navigation.open{background:#24192ff5;max-height:calc(100dvh - 100px)}
+}
+@media(max-width:600px){
+ body[data-glass] .header .nav{min-height:66px}
+ body[data-glass] .hero-features{gap:5px;max-width:100%}
+ body[data-glass] .hero-features>div,body[data-glass] .hero-features>div+div{padding:8px 5px;font-size:10px;border-radius:10px;gap:5px}
+ body[data-glass] .hero-features .icon{width:20px;height:20px}
+ body[data-glass] .quick-price{padding:7px 10px;min-height:41px}
+ body[data-glass] .material-card,body[data-glass] .faq,body[data-glass] .price-light,body[data-glass] .start-plan,body[data-glass] .step-detail{-webkit-backdrop-filter:none;backdrop-filter:none}
+ body[data-glass] .material-image{margin:4px 4px 0;border-radius:10px 10px 7px 7px}
+ body[data-glass] .case-proof-metrics{gap:7px}
+ body[data-glass] .case-proof-metrics>div{padding:6px 7px}
+ body[data-glass] .detail-dialog{max-height:85dvh}
+ body[data-glass] .dialog-header{background:#faf1edf9}
+ body[data-glass="luxury"] .header .nav{min-height:62px;border-radius:18px}
+ body[data-glass="luxury"] .brand-mark{width:39px;height:39px}
+ body[data-glass="editorial"] .materials-grid .material-card:first-child .material-body h3{font-size:14px}
+}
+@media(max-width:355px){body[data-glass] .hero-features>div,body[data-glass] .hero-features>div+div{font-size:9px;gap:4px;padding-inline:4px}body[data-glass] .hero-features .icon{width:17px;height:17px}body[data-glass="luxury"] .nav{padding:6px 9px}body[data-glass] .quick-price{padding-inline:8px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){body[data-glass] .header{background:#251b31}body[data-glass] .detail-dialog{background:#faf1ed}body[data-glass] .material-card{background:#fff9f5}body[data-glass="luxury"] .material-card,body[data-glass="editorial"] .materials-grid .material-card:first-child{background:#432d50}}
+@media(prefers-reduced-motion:reduce){body[data-glass] .material-card:hover,body[data-glass] .price-card:hover,body[data-glass] .material-card:hover .arrow-dot{transform:none}body[data-glass] .material-card::after,body[data-glass] .price-card::after{display:none}}
+@media print{body[data-glass] .header{position:static}body[data-glass] .dark-stage,body[data-glass] .light-stage,body[data-glass] .material-card,body[data-glass] .price-dark,body[data-glass] .price-light{background:white!important;color:black!important;box-shadow:none!important}body[data-glass] .material-body p,body[data-glass] .material-body h3,body[data-glass] .price-includes{color:black!important}body[data-glass] .hero-features>div,body[data-glass] .quick-price{color:black;background:white}}
+/* Final visual polish after inspecting the rendered desktop compositions. */
+body[data-glass]{background:#17101d}
+@media(min-width:1181px){body[data-glass="editorial"] .materials-intro h2{font-size:34px;text-wrap:balance}body[data-glass="editorial"] .materials-intro h2 br{display:none}}
